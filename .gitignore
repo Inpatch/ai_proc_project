@@ -1,0 +1,8 @@
+# Ignore eviroments
+.venv
+venv
+enviroment
+
+# Keep the dataset folder
+logs/*
+!logs/.gitkeep
