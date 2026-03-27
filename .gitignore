@@ -3,6 +3,5 @@
 venv
 enviroment
 
-# Keep the dataset folder
-logs/*
-!logs/.gitkeep
+
+data_set/denver_crime
