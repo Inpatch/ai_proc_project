@@ -1,4 +1,3 @@
-def hel():
-    pr
-    
+def test():
+    print("hello world")
     
