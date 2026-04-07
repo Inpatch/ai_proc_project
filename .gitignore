@@ -3,5 +3,6 @@
 venv
 enviroment
 
+data_set/*
+!data_set/super_store
 
-data_set/denver_crime
