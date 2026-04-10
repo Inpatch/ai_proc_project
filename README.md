@@ -48,6 +48,7 @@ move kaggle.json $HOME\.kaggle\
 - run "uv sync" in the terminal
 - Now you are ready to use the repo
 
+> remember to use uv add your_module_name if you want to add a library
 
 
 
